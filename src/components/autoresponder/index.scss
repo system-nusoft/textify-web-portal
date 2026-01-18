@@ -1,0 +1,25 @@
+.auto-responder-sms-box {
+    width: 53.12rem !important;
+    height: 6.25rem !important;
+    .sms-box {
+        background-color: rgb(250, 232, 208) !important;
+        padding: 0.5rem 1rem;
+        display: flex;
+        align-items: center;
+    }
+}
+
+.auto-responder {
+    width: 75rem !important;
+    height: 7.75rem !important;
+    border-radius: 0.5rem;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    padding: 0.625rem 3.25rem .75rem 3.25rem;
+    .auto-card-1 {
+       width: 100%;
+       padding: 0.2rem 0rem;
+        .ant-card-body {
+            padding: 0.5rem 0.75rem;
+        }
+    }
+}

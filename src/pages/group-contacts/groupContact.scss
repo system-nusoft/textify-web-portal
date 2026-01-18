@@ -1,0 +1,59 @@
+.groupContact-page {
+    height: 100%;
+
+    .groupContact-content {
+        overflow-y: auto !important;
+        margin: 1.25rem 0rem 1.25rem 0rem !important;
+        box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px !important;
+        background-color: white;
+
+        .header {
+            display: flex;
+            padding: 4rem 3rem;
+            align-items: center;
+            background: white;
+            justify-content: space-between;
+            height: 15rem !important;
+        }
+
+        .ant-card .ant-card-body {
+            padding: 0.25rem 1.5rem;
+        }
+        .add-contact-Group-btn{
+            position: absolute;
+            bottom: 2.5rem;
+            left: 32.5rem;
+            transform: translateX(-50%);
+        }
+    }
+}
+
+.add-group-modal {
+    .ant-modal-content {
+        min-height: 31.25rem;
+        width: 47rem;
+        border-radius: 0.5rem;
+        padding: 1rem 3rem 0rem 3rem;
+    }
+
+    .tag {
+        border-radius: 0.6rem !important;
+        padding: 0rem 0.5rem !important;
+        background-color: light beige !important;
+    }
+
+    .ant-modal-close {
+        padding-top: 0rem;
+        padding-right: 1rem;
+        background: transparent;
+        color: black;
+    }
+
+    .ant-modal-close:hover {
+        background: transparent;
+    }
+}
+
+.ant-layout {
+    border-color: #F5F5F5;
+}

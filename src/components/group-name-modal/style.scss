@@ -1,0 +1,21 @@
+.edit-modal{
+        .ant-modal-content {
+            height: 15rem !important;
+            width: 27rem !important;
+            border-radius: 0.5rem;
+            padding: 1.5rem 2rem 0rem 2rem;
+        }
+        .ant-modal-body{
+            padding: 2rem 0rem;
+        }
+        .ant-modal-close {
+            padding-top: 1rem;
+            padding-right: 1.5rem;
+            background: transparent;
+            color: black;
+        }
+    
+        .ant-modal-close:hover {
+            background: transparent;
+        }
+}

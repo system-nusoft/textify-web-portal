@@ -1,0 +1,140 @@
+.contact-page {
+
+
+    .contact-content {
+        overflow-y: auto !important;
+        margin: 1.25rem 0rem 1.25rem 0rem !important;
+        box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px !important;
+
+        .header {
+            display: flex;
+            padding: 0rem 2rem;
+            align-items: center;
+            justify-content: space-between;
+            height: 10rem !important;
+        }
+
+        .ant-card .ant-card-body {
+            padding: 0.75rem 1.5rem;
+        }
+
+        .ant-divider-horizontal {
+            margin: 0.5rem !important;
+        }
+
+        .add-contact-btn {
+            position: absolute;
+            left: 20.5rem;
+        }
+    }
+}
+
+
+.contact-event-modal {
+    .ant-modal-content {
+
+        width: 42.625rem !important;
+        border-radius: 0.5rem;
+        padding: 2rem 2.5rem 0rem 2.5rem;
+    }
+
+    .ant-modal-close {
+        padding-top: 1.5rem;
+        padding-right: 2rem;
+        background: transparent;
+        color: black;
+    }
+
+    .ant-modal-close:hover {
+        background: transparent;
+    }
+}
+
+.new-contact-modal {
+    .ant-modal-content {
+        width: 47rem !important;
+        border-radius: 0.5rem;
+        padding: 1rem 2rem 0rem 2rem;
+    }
+
+    .ant-modal-body {
+        padding: 2rem 6rem 1rem 7rem;
+    }
+
+    .ant-modal-footer {
+        text-align: end !important;
+        padding: 0rem 6rem 4rem 7rem;
+    }
+
+    .ant-modal-close {
+        padding-top: .5rem;
+        padding-right: 2rem;
+        background: transparent;
+        color: black;
+    }
+
+    .ant-modal-close:hover {
+        background: transparent;
+    }
+}
+
+.import-contact-modal {
+    .ant-modal-content {
+        width: 35rem !important;
+        border-radius: 0.5rem;
+        padding: 1rem 2rem 0rem 2rem;
+    }
+
+    .ant-modal-body {
+        padding: 2rem 6rem 1rem 7rem;
+    }
+
+    .ant-modal-footer {
+        text-align: end !important;
+        padding: 0rem 6rem 4rem 7rem;
+    }
+
+    .ant-modal-close {
+        padding-top: .5rem;
+        padding-right: 2rem;
+        background: transparent;
+        color: black;
+    }
+
+    .ant-modal-close:hover {
+        background: transparent;
+    }
+}
+
+.error-contact-modal {
+    .ant-modal-content {
+        min-width: 45rem;
+        border-radius: 0.5rem;
+        padding: 1rem 2rem 0rem 2rem;
+    }
+
+    .ant-modal-body {
+        padding-top: 1rem;
+    }
+
+    .ant-modal-footer {
+        text-align: end !important;
+        padding: 0rem 6rem 4rem 7rem;
+    }
+
+    .ant-modal-close {
+        padding-top: .5rem;
+        padding-right: 2rem;
+        background: transparent;
+        color: black;
+    }
+
+    .ant-modal-close:hover {
+        background: transparent;
+    }
+}
+
+
+.ant-layout {
+    border-color: #F5F5F5;
+}

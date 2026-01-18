@@ -1,0 +1,97 @@
+.converstion-page {
+    .converstion-content {
+        padding: 1.25rem 1rem 1.25rem 0rem !important;
+        box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px !important;
+
+        .subheader-user-info {
+            margin-top: 0.5rem;
+        }
+
+        .message-box {
+            height: calc(100vh - 6rem - 10.89rem) !important;
+            background-color: #F5F5F7 !important;
+            overflow-y: auto !important;
+            flex-direction: column-reverse;
+            display: flex;
+        }
+
+        .message-footer {
+            display: flex !important;
+            justify-content: space-between !important;
+            align-items: center !important;
+            padding: 1rem 0.625rem;
+            min-width: 100% !important;
+            min-height: 6.25rem !important;
+            background-color: #1C4DA1 !important;
+
+            .counter-text {
+                display: flex;
+                align-items: end;
+                justify-content: end;
+                color: white !important;
+                font-size: 0.875rem;
+            }
+
+            button {
+                border-radius: 3.15rem !important;
+            }
+        }
+
+        .add-converstion-btn {
+            position: absolute;
+            bottom: -3rem;
+            right: 0.8rem;
+        }
+    }
+}
+
+.add-convertion-modal {
+    .ant-modal-content {
+        min-height: 31rem !important;
+        width: 47rem !important;
+        border-radius: 0.5rem;
+        padding: 1rem 2rem 0rem 2rem;
+    }
+
+    .ant-modal-close {
+        padding-top: .5rem;
+        padding-right: 2rem;
+        background: transparent;
+        color: black;
+    }
+
+    .ant-modal-close:hover {
+        background: transparent;
+    }
+}
+
+.message {
+    border-radius: 0.62rem !important;
+    max-width: 48% !important;
+    padding: 0.9rem !important;
+}
+
+.message-text {
+    margin: 0;
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.message-meta {
+    display: flex !important;
+    justify-content: space-between !important;
+    font-size: 12px;
+    color: #666;
+    margin: 0;
+}
+
+.btn-hover {
+    &:hover {
+        background: #DBDBDB !important;
+
+        .anticon {
+            color: #E94B3D;
+        }
+    }
+}

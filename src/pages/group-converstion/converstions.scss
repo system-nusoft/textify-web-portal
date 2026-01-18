@@ -1,0 +1,55 @@
+.converstion-page {
+    .converstion-content {
+        padding: 1.25rem 1rem 1.25rem 0rem !important;
+        box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px !important;
+
+        .message-box {
+            height: calc(100vh - 6rem - 11rem) !important;
+            background-color: #F5F5F7 !important;
+            overflow-y: auto !important;
+        }
+
+        .message-footer {
+            display: flex !important;
+            justify-content: space-between !important;
+            align-items: center !important;
+            padding: 1rem 0.625rem;
+            min-width: 100% !important;
+            max-height: 7.25rem !important;
+            background-color: #1C4DA1 !important;
+
+            .counter-text {
+                display: flex;
+                align-items: center;
+                justify-content: start;
+                color: white !important;
+                font-size: 0.875rem;
+            }
+
+            button {
+                border-radius: 3.15rem !important;
+            }
+        }
+    }
+}
+
+.message {
+    border-radius: 0.62rem !important;
+    max-width: 48% !important;
+    padding: 0.9rem !important;
+}
+
+.message-text {
+    margin: 0;
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.message-meta {
+    display: flex !important;
+    justify-content: space-between !important;
+    font-size: 12px;
+    color: #666;
+    margin: 0;
+}
